@@ -1,0 +1,11 @@
+The libraries I used: (Mushroom Project)
+	•	pandas
+	•	numpy
+	•	matplotlib
+	•	scikit-learn (train_test_split, LabelEncoder, LogisticRegression,
+	•	RandomForestClassifier, KNeighborsClassifier, accuracy_score,
+	•	precision_score, recall_score, f1_score, confusion_matrix,
+	•	ConfusionMatrixDisplay)
+	•	tensorflow (Sequential, Dense, Dropout, Adam, plot_model)
+	•	TfidfVectorizer
+	•	gradio
